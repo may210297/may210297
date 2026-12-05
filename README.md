@@ -1,7 +1,7 @@
 ### Yuan Ma 👋
 
-AI Researcher · 📍 Beijing  
-M.S., Tsinghua University (2022 - 2025) · B.E., Tongji University (2017 - 2022) · Previously at Li Auto
+AI Researcher at SimpleAI (Pre-training) · Previously at Li Auto · 📍 Beijing  
+M.S., Tsinghua University (2022 - 2025) · B.E., Tongji University (2017 - 2022)
 
 [Homepage](https://may210297.github.io/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ) · [X](https://x.com/mayuan0602) · [Email](mailto:610712916@qq.com)
 
