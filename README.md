@@ -1,12 +1,12 @@
-### Yuan Ma
+### Hi, I'm Yuan Ma 👋
 
-AI Researcher & Builder. Exploring open problems in AI and building systems that work.
+AI Researcher & Builder · 📍 Beijing. Exploring open problems in AI and building systems that work.
 
 [Homepage](https://may210297.github.io/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ) · [X](https://x.com/mayuan0602) · [Email](mailto:yma020178@gmail.com)
 
 ---
 
-### Selected Works
+### 📄 Selected Works
 
 - **FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models**  
   *AAAI 2027* (Co-First & Project Lead) · [Paper](https://arxiv.org/abs/2607.14739) / [Project](https://liauto-research.github.io/FoMoVLA/) / [Code](https://github.com/may210297/FoMoVLA)  
