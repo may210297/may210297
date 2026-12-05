@@ -2,7 +2,7 @@
 
 AI Researcher & Builder · 📍 Beijing. Exploring open problems in AI and building systems that work.
 
-[Homepage](https://may210297.github.io/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ) · [X](https://x.com/mayuan0602) · [Email](mailto:yma020178@gmail.com)
+[Homepage](https://may210297.github.io/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ) · [X](https://x.com/mayuan0602) · [Email](mailto:610712916@qq.com)
 
 ---
 
